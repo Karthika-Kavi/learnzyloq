@@ -1,0 +1,20 @@
+{
+  "registrations": [
+    {
+      "id": "LZ-58232F",
+      "fullName": "karthika",
+      "email": "karthika11kavi@gmail.com",
+      "mobile": "8144753433",
+      "role": "Student / Fresher",
+      "consent": true,
+      "amountInr": 199,
+      "paymentStatus": "paid",
+      "submittedAt": "2026-12-15T07:29:04.424Z",
+      "razorpayOrderId": "order_demo_7d5db01b1016",
+      "paymentMode": "demo",
+      "razorpayPaymentId": "pay_demo_upi_8787HHQU",
+      "paidAt": "2026-12-16T05:47:22.430Z"
+    }
+  ],
+  "enquiries": []
+}
