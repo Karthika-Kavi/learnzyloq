@@ -1,0 +1,6 @@
+{
+  "name": "LearnZyloq",
+  "description": "LearnZyloq — Practical digital marketing and Meta Ads webinar registration and technology education platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
